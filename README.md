@@ -2,6 +2,14 @@
 
 A high-performance, single-file PHP directory lister and manager with a modern, responsive user interface. It transforms any folder on your server into a highly interactive, desktop-grade workspace instantly upon placement.
 
+<div align="center">
+
+| Screenshot |
+| :---: |
+| ![WorkBase Directory Lister Screenshot](./workbase-screenshot.png) |
+
+</div>
+
 ---
 
 ## Key Features
